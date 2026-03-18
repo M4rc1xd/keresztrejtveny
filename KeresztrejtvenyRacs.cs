@@ -11,6 +11,7 @@ public class KeresztrejtvenyRacs
     public int[,] Sorszamok;
 
     public KeresztrejtvenyRacs(string nev){
+        Nev = nev;
         beolvasAdatsorok(nev);
 
         Adatsorok = new List<string>();
