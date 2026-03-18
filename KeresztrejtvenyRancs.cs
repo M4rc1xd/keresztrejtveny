@@ -1,0 +1,42 @@
+using System.Runtime.InteropServices;
+
+public class KeresztrejtvenyRancs
+{
+    public string Nev;
+    public List<string> Adatsorok;
+    public int sorokDb;
+    public int oszlopDb;
+
+    public char[,] Racs;
+    public int[,] Sorszamok;
+
+    public KeresztrejtvenyRancs(string nev){
+        beolvasAdatsorok(nev);
+
+        Adatsorok = new List<string>();
+
+        sorokDb = Adatsorok.Count;
+        oszlopDb = Adatsorok[0].Length;
+
+        Racs = new char [sorokDb+2, oszlopDb+2];
+        Sorszamok = new int [sorokDb+2, oszlopDb+2];
+
+        feltoltRacs();
+    }
+    private void beolvasAdatsorok(string fajlNev){
+        foreach (var sor in File.ReadAllLines(fajlNev))
+        {
+            Adatsorok.Add(sor);
+        }
+    }
+
+    private void feltoltRacs(){
+        for (int i = 0; i < sorokDb; i++)
+        {
+            for (int j = 0; j < oszlopDb; j++)
+            {
+                Racs[i+1,j+1] = Adatsorok[i][j];
+            }
+        }
+    }
+}
