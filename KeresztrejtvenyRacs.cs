@@ -12,9 +12,8 @@ public class KeresztrejtvenyRacs
 
     public KeresztrejtvenyRacs(string nev){
         Nev = nev;
-        beolvasAdatsorok(nev);
-
         Adatsorok = new List<string>();
+        beolvasAdatsorok(nev);
 
         sorokDb = Adatsorok.Count;
         oszlopDb = Adatsorok[0].Length;
