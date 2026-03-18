@@ -1,6 +1,6 @@
 using System.Runtime.InteropServices;
 
-public class KeresztrejtvenyRancs
+public class KeresztrejtvenyRacs
 {
     public string Nev;
     public List<string> Adatsorok;
@@ -10,7 +10,7 @@ public class KeresztrejtvenyRancs
     public char[,] Racs;
     public int[,] Sorszamok;
 
-    public KeresztrejtvenyRancs(string nev){
+    public KeresztrejtvenyRacs(string nev){
         beolvasAdatsorok(nev);
 
         Adatsorok = new List<string>();
