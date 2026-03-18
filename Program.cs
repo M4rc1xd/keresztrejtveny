@@ -7,20 +7,36 @@ Console.WriteLine(keresztrejtveny1.oszlopDb);
 Console.WriteLine(keresztrejtveny2.sorokDb);
 Console.WriteLine(keresztrejtveny2.oszlopDb);
 
-for (int i = 0; i < keresztrejtveny1.sorokDb; i++)
+    Console.WriteLine();
+for (int i = 0; i < keresztrejtveny1.sorokDb+2; i++)
 {
-    for (int j = 0; j < keresztrejtveny1.oszlopDb; j++)
+    for (int j = 0; j < keresztrejtveny1.oszlopDb+2; j++)
     {
-        Console.Write(keresztrejtveny1.Racs[i, j]);
+        if (keresztrejtveny1.Racs[i, j] == '#')
+        {
+            Console.Write("##");
+        }
+        else
+        {
+            Console.Write("[]");
+        }
     }
     Console.WriteLine();
 }
 
-for (int i = 0; i < keresztrejtveny2.sorokDb; i++)
+    Console.WriteLine();
+for (int i = 0; i < keresztrejtveny2.sorokDb+2; i++)
 {
-    for (int j = 0; j < keresztrejtveny2.oszlopDb; j++)
+    for (int j = 0; j < keresztrejtveny2.oszlopDb+2; j++)
     {
-        Console.Write(keresztrejtveny2.Racs[i, j]);
+        if (keresztrejtveny2.Racs[i, j] == '#')
+        {
+            Console.Write("##");
+        }
+        else
+        {
+            Console.Write("[]");
+        }
     }
     Console.WriteLine();
 }
