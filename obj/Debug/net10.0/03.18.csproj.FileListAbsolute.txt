@@ -1,0 +1,14 @@
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/03.18.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/03.18.AssemblyInfoInputs.cache
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/03.18.AssemblyInfo.cs
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/03.18.csproj.CoreCompileInputs.cache
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/bin/Debug/net10.0/03.18
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/bin/Debug/net10.0/03.18.deps.json
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/bin/Debug/net10.0/03.18.runtimeconfig.json
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/bin/Debug/net10.0/03.18.dll
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/bin/Debug/net10.0/03.18.pdb
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/03.18.dll
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/refint/03.18.dll
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/03.18.pdb
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/03.18.genruntimeconfig.cache
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/ref/03.18.dll
