@@ -39,4 +39,23 @@ public class KeresztrejtvenyRacs
             }
         }
     }
+
+    public void KiirRacs()
+    {
+        for (int i = 0; i < sorokDb + 2; i++)
+        {
+            for (int j = 0; j < oszlopDb + 2; j++)
+            {
+                if (Racs[i, j] == '#')
+                {
+                    Console.Write("##");
+                }
+                else
+                {
+                    Console.Write("[]");
+                }
+            }
+            Console.WriteLine();
+        }
+    }
 }
