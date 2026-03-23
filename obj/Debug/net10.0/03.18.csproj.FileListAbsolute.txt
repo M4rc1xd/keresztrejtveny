@@ -12,3 +12,4 @@
 /Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/03.18.pdb
 /Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/03.18.genruntimeconfig.cache
 /Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/ref/03.18.dll
+/Users/marci/Desktop/Susu/Iskolai/CSharp/03.18/obj/Debug/net10.0/03.18.sourcelink.json

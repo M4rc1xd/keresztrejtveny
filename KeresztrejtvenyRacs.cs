@@ -58,4 +58,32 @@ public class KeresztrejtvenyRacs
             Console.WriteLine();
         }
     }
+
+    public int LegHosszabbFuggolegeSzo()
+    {
+        int maxHossz = 0;
+        
+        for (int j = 1; j < oszlopDb + 1; j++)
+        {
+            int aktualisHossz = 0;
+            
+            for (int i = 1; i < sorokDb + 2; i++)
+            {
+                if (i < sorokDb + 1 && Racs[i, j] != '#')
+                {
+                    aktualisHossz++;
+                }
+                else
+                {
+                    if (aktualisHossz > maxHossz)
+                    {
+                        maxHossz = aktualisHossz;
+                    }
+                    aktualisHossz = 0;
+                }
+            }
+        }
+        
+        return maxHossz;
+    }
 }

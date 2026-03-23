@@ -1,14 +1,17 @@
 ﻿var keresztrejtveny1 = new KeresztrejtvenyRacs("kr1.txt");
 var keresztrejtveny2 = new KeresztrejtvenyRacs("kr2.txt");
 
-Console.WriteLine(keresztrejtveny1.sorokDb);
-Console.WriteLine(keresztrejtveny1.oszlopDb);
+Console.WriteLine("Otos feladat:");
+Console.WriteLine($"Elso keresztrejtveny: {keresztrejtveny1.sorokDb} x {keresztrejtveny1.oszlopDb}");
 
-Console.WriteLine(keresztrejtveny2.sorokDb);
-Console.WriteLine(keresztrejtveny2.oszlopDb);
+Console.WriteLine($"Masodik keresztrejtveny: {keresztrejtveny2.sorokDb} x {keresztrejtveny2.oszlopDb}");
 
-Console.WriteLine();
+Console.WriteLine("Hatos feladat: ");
 keresztrejtveny1.KiirRacs();
 
 Console.WriteLine();
 keresztrejtveny2.KiirRacs();
+
+Console.WriteLine("Hetes feladat: ");
+Console.WriteLine($"Elso keresztrejtveny: {keresztrejtveny1.LegHosszabbFuggolegeSzo()}");
+Console.WriteLine($"Masodik keresztrejtveny: {keresztrejtveny2.LegHosszabbFuggolegeSzo()}");
