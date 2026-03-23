@@ -86,4 +86,44 @@ public class KeresztrejtvenyRacs
         
         return maxHossz;
     }
+
+    public void VizszintesSzavakOsszefoglalasa()
+    {
+        Dictionary<int, int> szavakHosszAlapjan = new Dictionary<int, int>();
+        
+        for (int i = 1; i < sorokDb + 1; i++)
+        {
+            int aktualisHossz = 0;
+            
+            for (int j = 1; j < oszlopDb + 2; j++)
+            {
+                if (j < oszlopDb + 1 && Racs[i, j] != '#')
+                {
+                    aktualisHossz++;
+                }
+                else
+                {
+                    if (aktualisHossz > 0)
+                    {
+                        if (!szavakHosszAlapjan.ContainsKey(aktualisHossz))
+                        {
+                            szavakHosszAlapjan[aktualisHossz] = 0;
+                        }
+                        szavakHosszAlapjan[aktualisHossz]++;
+                    }
+                    aktualisHossz = 0;
+                }
+            }
+        }
+        
+        foreach (var hossz in szavakHosszAlapjan.Keys.OrderBy(x => x))
+        {
+            Console.Write($"{hossz} betus: {szavakHosszAlapjan[hossz]}");
+            if (hossz != szavakHosszAlapjan.Keys.Max())
+            {
+                Console.Write(", ");
+            }
+        }
+        Console.WriteLine();
+    }
 }

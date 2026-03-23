@@ -15,3 +15,9 @@ keresztrejtveny2.KiirRacs();
 Console.WriteLine("Hetes feladat: ");
 Console.WriteLine($"Elso keresztrejtveny: {keresztrejtveny1.LegHosszabbFuggolegeSzo()}");
 Console.WriteLine($"Masodik keresztrejtveny: {keresztrejtveny2.LegHosszabbFuggolegeSzo()}");
+
+Console.WriteLine("Nyolcadik feladat: ");
+Console.Write("Elso keresztrejtveny: ");
+keresztrejtveny1.VizszintesSzavakOsszefoglalasa();
+Console.Write("Masodik keresztrejtveny: ");
+keresztrejtveny2.VizszintesSzavakOsszefoglalasa();
